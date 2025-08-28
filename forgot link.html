@@ -1,0 +1,33 @@
+<?php session_start(); ?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BYTE LINK - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1><b>BYTE LINK</b></h1>
+
+  <form class="border" method="POST" action="authenticate.php">
+    <div class="BUSINESS">
+      <h1>Login</h1>
+      
+      <?php if (isset($_SESSION['error'])): ?>
+        <p class="error"><?= $_SESSION['error']; unset($_SESSION['error']); ?></p>
+      <?php endif; ?>
+      
+      <input name="username" placeholder="Username" required>
+      <br><br>
+      <input name="password" type="password" placeholder="Password" required>
+      <br><br>
+      <input class="button" type="submit" value="Submit">
+
+      <p><a href="forgot-password.html">Forgot Password?</a></p>
+    </div>
+  </form>
+
+  <p>&copy; 2025 BYTE LINK All RIGHTS RESERVED.</p>
+</body>
+</html>

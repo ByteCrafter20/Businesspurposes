@@ -1,0 +1,10 @@
+/bytelink
+│
+├── config.php
+├── login.php
+├── signup.php   ✅ NEW
+├── authenticate.php
+├── register.php ✅ NEW (signup logic)
+├── dashboard.php
+├── logout.php   ✅ NEW
+├── style.css

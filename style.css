@@ -1,0 +1,45 @@
+body {
+  background-color: lightblue;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  margin-top: 20px;
+}
+
+.BUSINESS {
+  border: solid black;
+  border-radius: 25px;
+  padding: 40px;
+  margin: 20px auto;
+  text-align: center;
+  width: 300px;
+  background: white;
+}
+
+.border {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.button {
+  padding: 10px 20px;
+  background: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.button:active {
+  background-color: darkgreen;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
